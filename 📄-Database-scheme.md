@@ -10,4 +10,4 @@
   * 📌  Hotel
 
 
-### _📑 The database works on a one - to-many basis, the tables are linked via the Driver table via the driver_id field_
+### _📑  The tables are linked on a one - to - many and  one - to - one basis
