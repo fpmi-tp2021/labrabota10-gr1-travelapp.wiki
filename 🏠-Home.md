@@ -9,4 +9,4 @@ _Structure:_
 * [File diagrams]()
 * [Additional specification](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%E2%9A%99Additional-specification)
 * [Database scheme]()
-* [Project presentation](https://docs.google.com/presentation/d/1oXcg7A5LKVFdsEyhjslfqTylyNcXnzhxLaM2fSScWdc/edit#slide=id.gcad4308a0c_4_5)
+* [Project presentation](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%F0%9F%8E%9EProject-presentation)
