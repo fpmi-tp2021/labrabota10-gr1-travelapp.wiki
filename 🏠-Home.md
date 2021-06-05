@@ -6,7 +6,7 @@ The program is designed for searching and booking hotels, as well as finding a c
 _Structure:_
 
 * [Functional requirements]()
-* [File diagrams]()
+* [File diagrams](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%F0%9F%93%8E-File-diagrams)
 * [Additional specification](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%E2%9A%99Additional-specification)
 * [Database scheme](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%F0%9F%93%84-Database-scheme)
 * [Project presentation](https://github.com/fpmi-tp2021/labrabota10-gr1-travelapp/wiki/%F0%9F%8E%9EProject-presentation)
