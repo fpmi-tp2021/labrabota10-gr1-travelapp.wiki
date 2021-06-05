@@ -15,12 +15,16 @@ The application must be able to perform the following functions:
 
 ## _📃 *Usage scenarios*_
 
-* Administrator: 
-* Update data in the database: 
-   * 📌  Update 
-   * 📌   Add 
-   * 📌  Delete
-   * 📌   Show all information by specific query
-
-*  Driver:
-      * 📌   Show data by specific query
+* User: 
+* Search Hotel: 
+   * 📌  Make Room Booking 
+   * 📌  Modify Room Reservation
+   * 📌  Cancel Reservation
+* Search Transport: 
+   * 📌  Select Route
+   * 📌  Book A Seat
+   * 📌  Modify Seat Reservation
+   * 📌  Cancel Reservation   
+* Add Hotel To "Favorites"
+*  Administrator:
+      * 📌  View  B
