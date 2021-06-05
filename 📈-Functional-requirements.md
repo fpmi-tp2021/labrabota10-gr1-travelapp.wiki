@@ -8,7 +8,19 @@ The application must be able to perform the following functions:
 * Ability to choose a route;
 *Ability to add hotels to the "Favorites" section”;
 
-## *Use case diagram*
+# Use case diagram
 
 
 <img data-canonical- src="https://drive.google.com/file/d/1Rq23vX6_2w8QSrNtv2XTJikykWsWV8LP/view?usp=sharing" width="90%" height="60%"/>
+
+## _📃 *Usage scenarios*_
+
+* Administrator: 
+* Update data in the database: 
+   * 📌  Update 
+   * 📌   Add 
+   * 📌  Delete
+   * 📌   Show all information by specific query
+
+*  Driver:
+      * 📌   Show data by specific query
