@@ -27,4 +27,4 @@ The application must be able to perform the following functions:
    * 📌  Cancel Reservation   
 * Add Hotel To "Favorites"
 *  Administrator:
-      * 📌  View  B
+      * 📌  View  Booking
