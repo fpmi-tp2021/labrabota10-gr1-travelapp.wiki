@@ -10,6 +10,7 @@ Usability
 * The application should perform a quick search and sort based on the user's preference. 
 * The interface of the entire application should be user-friendly and understandable.
 * It is necessary to provide the opportunity to use the product to a wide range of people with a variety of (ilimited) capabilities.
+
 Productivity requirements
 ------------------
 * The application must maintain high responsiveness when multiple users access it at the same time;
