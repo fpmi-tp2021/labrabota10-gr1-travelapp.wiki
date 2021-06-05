@@ -3,6 +3,7 @@ Reliability requirements
 * It is necessary to provide protection against hacking of the application at all stages of its operation.
 * It is necessary to make the application "light". Thus, it will not require a huge Internet connection speed and will not waste user traffic.
 * Vulnerability to viruses should be reduced.
+
 Usability
 ------------------
 * The application must be localized. 
