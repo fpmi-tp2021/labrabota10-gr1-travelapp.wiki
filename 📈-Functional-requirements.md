@@ -7,3 +7,8 @@ The application must be able to perform the following functions:
 * Ability to select and book means of transport;
 * Ability to choose a route;
 *Ability to add hotels to the "Favorites" section”;
+
+## *Use case diagram*
+
+
+<img data-canonical- src="https://drive.google.com/file/d/1Rq23vX6_2w8QSrNtv2XTJikykWsWV8LP/view?usp=sharing" width="90%" height="60%"/>
